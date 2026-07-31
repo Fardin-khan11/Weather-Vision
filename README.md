@@ -80,7 +80,7 @@ WeatherVision/
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/WeatherVision.git
+git clone https://github.com/Fardin-khan11/Weather-Vision
 ```
 
 Go to the project directory
